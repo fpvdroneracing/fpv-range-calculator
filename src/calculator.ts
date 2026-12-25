@@ -4,7 +4,7 @@ import { BAND_NOTES, allowedLossDb, eirpMw, fresnelMidRadiusM, maxRangeKm } from
 import { LABELS } from "./labels.js";
 import { TEXTS, type Locale } from "./texts.js";
 
-export type ComputeError = "invalid" | "overlapInvalid" | "usableInvalid";
+export type ComputeError = "invalid" | "overlapInvalid" | "usableInvalid" | "rateInvalid" | "packsInvalid";
 export type Computed<T> = { ok: true; value: T } | { ok: false; error: ComputeError };
 
 const bad = (error: ComputeError = "invalid"): { ok: false; error: ComputeError } => ({ ok: false, error });

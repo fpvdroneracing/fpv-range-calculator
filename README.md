@@ -93,12 +93,14 @@ npm test
 
 ## Related
 
-All five calculators, an MCP server for AI assistants and a Chrome extension live in [fpv-calculators](https://github.com/fpvdroneracing/fpv-calculators). The other calculators on their own:
+All seven calculators, an MCP server for AI assistants and a Chrome extension live in [fpv-calculators](https://github.com/fpvdroneracing/fpv-calculators). The other calculators on their own:
 
 - [ND Filter Calculator for Drone Video](https://github.com/fpvdroneracing/nd-filter-calculator)
 - [GSD Calculator for Drone Mapping](https://github.com/fpvdroneracing/gsd-calculator)
 - [Drone Flight Time Calculator](https://github.com/fpvdroneracing/drone-flight-time-calculator)
 - [Motor KV Calculator: KV to RPM and Tip Speed](https://github.com/fpvdroneracing/motor-kv-calculator)
+- [LiPo Battery Calculator](https://github.com/fpvdroneracing/lipo-battery-calculator)
+- [Thrust-to-Weight Ratio Calculator for Drones](https://github.com/fpvdroneracing/thrust-to-weight-calculator)
 
 ## Privacy
 
