@@ -1,0 +1,48 @@
+{
+  "name": "fpv-range-calculator",
+  "version": "1.0.0",
+  "description": "FPV range calculator: theoretical line-of-sight range from frequency, power, antennas and receiver sensitivity, with Fresnel zone and EIRP. TypeScript, tested.",
+  "type": "module",
+  "license": "MIT",
+  "author": "fpvdrone.racing (https://fpvdrone.racing/)",
+  "homepage": "https://fpvdrone.racing/tools/fpv-range-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fpvdroneracing/fpv-range-calculator.git"
+  },
+  "bugs": "https://github.com/fpvdroneracing/fpv-range-calculator/issues",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "fpv",
+    "drone",
+    "link-budget",
+    "range-calculator",
+    "fresnel-zone",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "4.1.9"
+  }
+}

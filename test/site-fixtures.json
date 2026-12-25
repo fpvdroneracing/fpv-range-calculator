@@ -1,0 +1,158 @@
+{
+  "source": "Result lines shown by the calculator on fpvdrone.racing/tools/fpv-range-calculator for these inputs",
+  "captured": "2026-12-25",
+  "cases": [
+    {
+      "id": "range-default",
+      "locale": "en",
+      "input": {
+        "freqMhz": 5800,
+        "txPowerMw": 25,
+        "txGainDbi": 2,
+        "rxGainDbi": 2,
+        "rxSensitivityDbm": -90,
+        "fadeMarginDb": 10
+      },
+      "rows": [
+        {
+          "label": "Allowed path loss",
+          "value": "98.0 dB"
+        },
+        {
+          "label": "Theoretical line-of-sight range",
+          "value": "0.33 km (≈ 326 m)"
+        },
+        {
+          "label": "First Fresnel zone radius at mid-path",
+          "value": "2.1 m"
+        },
+        {
+          "label": "60 % of that radius (keep this clear)",
+          "value": "1.2 m"
+        },
+        {
+          "label": "EIRP",
+          "value": "39.6 mW"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "EU (CEPT ERC/REC 70-03) and Romania (ANCOM): 5725–5875 MHz short-range devices may radiate up to 25 mW EIRP without a licence. Check your national rules."
+      ]
+    },
+    {
+      "id": "range-2400-600mw",
+      "locale": "en",
+      "input": {
+        "freqMhz": 2400,
+        "txPowerMw": 600,
+        "txGainDbi": 5,
+        "rxGainDbi": 2,
+        "rxSensitivityDbm": -105,
+        "fadeMarginDb": 20
+      },
+      "rows": [
+        {
+          "label": "Allowed path loss",
+          "value": "119.8 dB"
+        },
+        {
+          "label": "Theoretical line-of-sight range",
+          "value": "9.69 km"
+        },
+        {
+          "label": "First Fresnel zone radius at mid-path",
+          "value": "17.4 m"
+        },
+        {
+          "label": "60 % of that radius (keep this clear)",
+          "value": "10.4 m"
+        },
+        {
+          "label": "EIRP",
+          "value": "1,897 mW"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "EU and Romania: 2400–2483.5 MHz non-specific short-range devices up to 10 mW EIRP; CEPT allows up to 100 mW EIRP for wideband data systems with adaptive access (ERC/REC 70-03 Annex 3). Check your national rules."
+      ]
+    },
+    {
+      "id": "range-default",
+      "locale": "ro",
+      "input": {
+        "freqMhz": 5800,
+        "txPowerMw": 25,
+        "txGainDbi": 2,
+        "rxGainDbi": 2,
+        "rxSensitivityDbm": -90,
+        "fadeMarginDb": 10
+      },
+      "rows": [
+        {
+          "label": "Pierderea admisă pe traseu",
+          "value": "98,0 dB"
+        },
+        {
+          "label": "Raza teoretică în vedere directă",
+          "value": "0,33 km (≈ 326 m)"
+        },
+        {
+          "label": "Raza primei zone Fresnel la mijlocul traseului",
+          "value": "2,1 m"
+        },
+        {
+          "label": "60 % din această rază (ține-o liberă)",
+          "value": "1,2 m"
+        },
+        {
+          "label": "EIRP",
+          "value": "39,6 mW"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "UE (CEPT ERC/REC 70-03) și România (ANCOM): în 5725–5875 MHz, dispozitivele cu rază scurtă pot radia până la 25 mW p.e.i.r. fără licență. Verifică regulile naționale."
+      ]
+    },
+    {
+      "id": "range-2400-600mw",
+      "locale": "ro",
+      "input": {
+        "freqMhz": 2400,
+        "txPowerMw": 600,
+        "txGainDbi": 5,
+        "rxGainDbi": 2,
+        "rxSensitivityDbm": -105,
+        "fadeMarginDb": 20
+      },
+      "rows": [
+        {
+          "label": "Pierderea admisă pe traseu",
+          "value": "119,8 dB"
+        },
+        {
+          "label": "Raza teoretică în vedere directă",
+          "value": "9,69 km"
+        },
+        {
+          "label": "Raza primei zone Fresnel la mijlocul traseului",
+          "value": "17,4 m"
+        },
+        {
+          "label": "60 % din această rază (ține-o liberă)",
+          "value": "10,4 m"
+        },
+        {
+          "label": "EIRP",
+          "value": "1.897 mW"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "UE și România: în 2400–2483,5 MHz, dispozitivele nespecifice cu rază scurtă până la 10 mW p.e.i.r.; CEPT permite până la 100 mW p.e.i.r. pentru sisteme de date de bandă largă cu acces adaptiv (ERC/REC 70-03 Anexa 3). Verifică regulile naționale."
+      ]
+    }
+  ]
+}
